@@ -1,0 +1,20 @@
+<html>
+  <body>
+    <button id="mr">click me</button>
+    <p id="p1"></p>
+    <script>
+      const mr = document.querySelector("#mr");
+      const p1 = document.querySelector("#p1");
+
+      let count = 60999;
+
+      function pressam() {
+        mr.textContent = "Try again!";
+        p1.textContent = `${count} click so far`;
+
+        count += 60000;
+      };
+      mr.addEventListener("click", pressam);
+    </script>
+  </body>
+</html>
